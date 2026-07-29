@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIGNAL // Cybersecurity Awareness</title>
+<meta name="description" content="Learn to spot the threats that actually get people breached — phishing, weak passwords, social engineering, and more. Run a 90-second security checkup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a href="#top" class="brand">
+      <span class="brand-mark">◈</span>
+      <span>SIGNAL<span class="brand-slash">://</span></span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="#threats">Case Files</a>
+      <a href="#checkup">Checkup</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Briefings</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">
+        <span class="toggle-track"><span class="toggle-thumb"></span></span>
+        <span class="toggle-label" id="theme-label">DARK</span>
+      </button>
+      <button class="hamburger" id="hamburger" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <p class="eyebrow mono">FILE NO. 2026-AW-01 · STATUS: <span class="stamp">ONGOING</span></p>
+    <h1 class="hero-title">
+      <span class="redact-line" data-reveal>Most breaches don't start with a genius hacker.</span>
+      <span class="redact-line" data-reveal>They start with <em>one tired click.</em></span>
+    </h1>
+    <p class="hero-sub">
+      This is a field brief on the habits that actually keep people safe online —
+      no jargon, no fear-mongering. Read the case files, run your own 90-second
+      checkup, and close the gaps before someone else finds them.
+    </p>
+    <div class="hero-cta">
+      <a href="#checkup" class="btn btn-primary">Run my security checkup</a>
+      <a href="#threats" class="btn btn-ghost">Browse the case files</a>
+    </div>
+    <dl class="hero-stats mono">
+      <div><dt>91%</dt><dd>of breaches start with phishing email</dd></div>
+      <div><dt>&lt; 2 hrs</dt><dd>average time to click on a live phishing test</dd></div>
+      <div><dt>1 habit</dt><dd>a password manager beats a dozen rules</dd></div>
+    </dl>
+  </section>
+
+  <!-- CASE FILES / THREATS -->
+  <section class="section" id="threats">
+    <div class="wrap">
+      <p class="eyebrow mono">CASE FILES</p>
+      <h2 class="section-title redact-line" data-reveal>Five threats worth knowing by name.</h2>
+      <p class="section-sub">Click a file to expand it. Each one includes what it looks like, and the one habit that neutralizes it.</p>
+
+      <div class="dossier-grid">
+
+        <article class="dossier" tabindex="0">
+          <div class="dossier-head">
+            <span class="dossier-tag risk-high mono">HIGH RISK</span>
+            <span class="dossier-id mono">FILE 01</span>
+          </div>
+          <h3>Phishing &amp; Smishing</h3>
+          <p class="dossier-teaser">Fake emails and texts pretending to be your bank, boss, or delivery service.</p>
+          <div class="dossier-body">
+            <p><strong>Looks like:</strong> "Your account is locked, verify now" — urgent tone, a link, a countdown.</p>
+            <p><strong>Defuse it:</strong> Never click the link in the message. Open the site yourself, or call the company using a number you already trust.</p>
+          </div>
+        </article>
+
+        <article class="dossier" tabindex="0">
+          <div class="dossier-head">
+            <span class="dossier-tag risk-high mono">HIGH RISK</span>
+            <span class="dossier-id mono">FILE 02</span>
+          </div>
+          <h3>Reused Passwords</h3>
+          <p class="dossier-teaser">One password, everywhere — until one site leaks it, and every account falls with it.</p>
+          <div class="dossier-body">
+            <p><strong>Looks like:</strong> "Login attempt from unknown device" alerts you don't recognize, on sites you forgot you had.</p>
+            <p><strong>Defuse it:</strong> Use a password manager and unique passwords per site. It's the single highest-leverage habit on this page.</p>
+          </div>
+        </article>
+
+        <article class="dossier" tabindex="0">
+          <div class="dossier-head">
+            <span class="dossier-tag risk-med mono">MEDIUM RISK</span>
+            <span class="dossier-id mono">FILE 03</span>
+          </div>
+          <h3>Public Wi-Fi Snooping</h3>
+          <p class="dossier-teaser">Open networks at cafés and airports can expose unencrypted traffic to anyone nearby.</p>
+          <div class="dossier-body">
+            <p><strong>Looks like:</strong> A network named "Free_Airport_WiFi" with no password at all.</p>
+            <p><strong>Defuse it:</strong> Use your phone's hotspot when possible, or a trusted VPN. Avoid logging into banking sites on open Wi-Fi.</p>
+          </div>
+        </article>
+
+        <article class="dossier" tabindex="0">
+          <div class="dossier-head">
+            <span class="dossier-tag risk-high mono">HIGH RISK</span>
+            <span class="dossier-id mono">FILE 04</span>
+          </div>
+          <h3>Social Engineering</h3>
+          <p class="dossier-teaser">Someone impersonates IT support, a vendor, or a coworker to talk their way past you.</p>
+          <div class="dossier-body">
+            <p><strong>Looks like:</strong> A confident phone call asking you to "confirm" your login details or install "a quick fix."</p>
+            <p><strong>Defuse it:</strong> Real IT teams don't ask for your password. Hang up, verify through an official channel, then call back.</p>
+          </div>
+        </article>
+
+        <article class="dossier" tabindex="0">
+          <div class="dossier-head">
+            <span class="dossier-tag risk-med mono">MEDIUM RISK</span>
+            <span class="dossier-id mono">FILE 05</span>
+          </div>
+          <h3>Outdated Software</h3>
+          <p class="dossier-teaser">Old apps and operating systems carry known holes that patches already fixed for everyone else.</p>
+          <div class="dossier-body">
+            <p><strong>Looks like:</strong> That "Update available" notification you've dismissed for three weeks.</p>
+            <p><strong>Defuse it:</strong> Turn on automatic updates. A patched system closes doors attackers are actively scanning for.</p>
+          </div>
+        </article>
+
+        <article class="dossier dossier-note" tabindex="0">
+          <div class="dossier-head">
+            <span class="dossier-tag risk-low mono">GOOD NEWS</span>
+            <span class="dossier-id mono">FILE 06</span>
+          </div>
+          <h3>You don't need to be paranoid.</h3>
+          <p class="dossier-teaser">Security isn't about distrusting everything — it's a small set of habits, run consistently.</p>
+          <div class="dossier-body">
+            <p>Two-factor authentication, a password manager, and a two-second pause before clicking cover most of what actually goes wrong.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKUP QUIZ -->
+  <section class="section section-alt" id="checkup">
+    <div class="wrap">
+      <p class="eyebrow mono">SELF-ASSESSMENT</p>
+      <h2 class="section-title redact-line" data-reveal>Run your 90-second checkup.</h2>
+      <p class="section-sub">Answer honestly. This stays on your device — nothing is sent anywhere.</p>
+
+      <div class="quiz-card" id="quiz-card">
+        <div class="quiz-progress"><div class="quiz-progress-bar" id="quiz-progress-bar"></div></div>
+
+        <div class="quiz-question" data-q="0">
+          <p class="quiz-number mono">Q1 / 5</p>
+          <h3>Do you use a different password for every important account?</h3>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-score="2">Yes, always</button>
+            <button class="quiz-opt" data-score="1">Some accounts</button>
+            <button class="quiz-opt" data-score="0">No, I reuse one</button>
+          </div>
+        </div>
+
+        <div class="quiz-question" data-q="1" hidden>
+          <p class="quiz-number mono">Q2 / 5</p>
+          <h3>Is two-factor authentication (2FA) turned on for your email?</h3>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-score="2">Yes</button>
+            <button class="quiz-opt" data-score="1">Not sure</button>
+            <button class="quiz-opt" data-score="0">No</button>
+          </div>
+        </div>
+
+        <div class="quiz-question" data-q="2" hidden>
+          <p class="quiz-number mono">Q3 / 5</p>
+          <h3>When you get an urgent email asking you to click a link, what do you do?</h3>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-score="2">Check the sender / verify separately</button>
+            <button class="quiz-opt" data-score="1">Look it over, then decide</button>
+            <button class="quiz-opt" data-score="0">Click if it looks legit</button>
+          </div>
+        </div>
+
+        <div class="quiz-question" data-q="3" hidden>
+          <p class="quiz-number mono">Q4 / 5</p>
+          <h3>How often do you install software updates?</h3>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-score="2">Automatically, right away</button>
+            <button class="quiz-opt" data-score="1">Eventually</button>
+            <button class="quiz-opt" data-score="0">Rarely</button>
+          </div>
+        </div>
+
+        <div class="quiz-question" data-q="4" hidden>
+          <p class="quiz-number mono">Q5 / 5</p>
+          <h3>On public Wi-Fi, do you avoid logging into banking or sensitive accounts?</h3>
+          <div class="quiz-options">
+            <button class="quiz-opt" data-score="2">Yes, always</button>
+            <button class="quiz-opt" data-score="1">Sometimes</button>
+            <button class="quiz-opt" data-score="0">Never thought about it</button>
+          </div>
+        </div>
+
+        <div class="quiz-result" id="quiz-result" hidden>
+          <p class="quiz-number mono">RESULT</p>
+          <h3 id="quiz-result-title">—</h3>
+          <p id="quiz-result-text">—</p>
+          <button class="btn btn-ghost" id="quiz-restart" type="button">Run it again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <p class="eyebrow mono">DEBRIEF</p>
+      <h2 class="section-title redact-line" data-reveal>Frequently asked questions.</h2>
+
+      <div class="accordion" id="accordion">
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>Is a password manager actually safe to use?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Yes — reputable password managers encrypt your data locally, and using one is far safer than reusing passwords or writing them down. The risk of one weak, reused password is much higher than the risk of a well-reviewed manager.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>What's the single most effective thing I can do this week?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Turn on two-factor authentication for your email account. Email is usually the recovery path for everything else you own, so protecting it protects the rest.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>How do I know if a link is actually safe to click?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Hover over it first to preview the real destination, check the sender's full email address (not just the display name), and if there's any urgency or pressure in the message, treat that urgency itself as a warning sign.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>I think I already clicked something I shouldn't have. Now what?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-panel">
+            <p>Change the password for that account immediately from a different, trusted device, turn on 2FA if it isn't already on, and let your IT team or the service's support line know. Acting in the first few minutes matters far more than getting it perfect.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / NEWSLETTER -->
+  <section class="section section-alt" id="contact">
+    <div class="wrap contact-wrap">
+      <div class="contact-copy">
+        <p class="eyebrow mono">STAY BRIEFED</p>
+        <h2 class="section-title redact-line" data-reveal>Get one short brief a month.</h2>
+        <p class="section-sub">No spam, no fear tactics — just the one habit worth adopting that month. Unsubscribe anytime.</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Jordan Rivera" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="message">Anything specific you want covered? (optional)</label>
+        <textarea id="message" name="message" rows="3" placeholder="e.g. how to spot fake job offers"></textarea>
+
+        <button type="submit" class="btn btn-primary">Send me the brief</button>
+        <p class="form-note mono" id="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p class="mono">SIGNAL:// — a cybersecurity awareness brief. Built for learning, not for scaring you.</p>
+    <p class="mono">© 2026 · No trackers, no data collected.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
